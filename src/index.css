@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* VilĀura Brand Color System - Earthy & Natural */
+    --background: 41 21% 97%;
+    --foreground: 28 25% 15%;
+
+    --card: 41 21% 97%;
+    --card-foreground: 28 25% 15%;
+
+    --popover: 41 21% 97%;
+    --popover-foreground: 28 25% 15%;
+
+    /* Sage green primary - natural & calming */
+    --primary: 78 25% 45%;
+    --primary-foreground: 41 21% 97%;
+    --primary-glow: 78 40% 75%;
+
+    /* Warm cream secondary */
+    --secondary: 41 35% 88%;
+    --secondary-foreground: 28 25% 15%;
+
+    /* Soft muted tones */
+    --muted: 41 20% 92%;
+    --muted-foreground: 28 15% 55%;
+
+    /* Golden accent for highlights */
+    --accent: 45 85% 70%;
+    --accent-foreground: 28 25% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 41 21% 97%;
+
+    --border: 41 15% 85%;
+    --input: 41 15% 85%;
+    --ring: 78 25% 45%;
+
+    /* Custom brand gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(41 35% 88%), hsl(78 40% 85%));
+    --gradient-card: linear-gradient(180deg, hsl(41 21% 97%), hsl(41 25% 94%));
+    --gradient-accent: linear-gradient(135deg, hsl(45 85% 70%), hsl(45 75% 60%));
+    
+    /* Shadows with brand colors */
+    --shadow-soft: 0 4px 20px hsl(28 25% 15% / 0.08);
+    --shadow-card: 0 8px 32px hsl(78 25% 45% / 0.12);
+    --shadow-glow: 0 0 24px hsl(78 40% 75% / 0.4);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
